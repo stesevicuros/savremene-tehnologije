@@ -1,0 +1,17 @@
+{
+  "name": "monitoring-rijeka-klijent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "React klijent. Posle izmjene u src/ pokreni: npm install (prvi put) pa npm run napravi",
+  "scripts": {
+    "napravi": "node napravi.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

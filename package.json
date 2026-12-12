@@ -1,0 +1,11 @@
+{
+  "name": "monitoring-rijeka",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Monitoring rijeka Crne Gore - rano upozorenje na poplave (projekat iz predmeta Savremene tehnologije)",
+  "scripts": {
+    "lokalno": "node lokalno.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,5 +1,7 @@
 # Monitoring rijeka Crne Gore
 
+Demo: https://monitoring-rijeka.vercel.app
+
 Rano upozorenje na poplave: sajt prati protok na sedam mjernih tačaka na šest rijeka (Bojana, Morača, Zeta, Lim, Tara, Ćehotina),
 računa nivo opasnosti od 0 do 4 i za svaku rijeku objašnjava šta podaci znače i šta treba uraditi.
 
